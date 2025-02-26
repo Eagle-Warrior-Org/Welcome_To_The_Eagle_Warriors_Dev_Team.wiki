@@ -10,3 +10,5 @@ If we desire a public facing wiki we will need to decide what it should and shou
 Github allows wikis to be cloned by appending 'wiki.git' to the repo url. But because we have a free account this can only be done on a public repo. [How do I clone a Github wiki](https://gist.github.com/subfuzion/0d3f19c4f780a7d75ba2) 
 
 Although posting a wiki with documentation on GitHub may not be the best solution, this privides a practical way to include documentation.
+
+[Docs Home](../Home.md)

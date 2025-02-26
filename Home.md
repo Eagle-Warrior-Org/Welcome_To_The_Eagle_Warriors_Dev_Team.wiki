@@ -15,4 +15,4 @@ List below are some links with more info about the project placed in wiki.git pu
 
 [01.02 Learn AI](/wiki/02LearnAI/02LearnAI.md)
 
-[01.03 Wiki](/Eagle-Warrior-Org/Welcome_To_The_Eagle_Warriors_Dev_Team.wiki/03Wiki.md)
+[01.03 Wiki](Eagle-Warrior-Org/Welcome_To_The_Eagle_Warriors_Dev_Team/wiki/03Wiki.md)

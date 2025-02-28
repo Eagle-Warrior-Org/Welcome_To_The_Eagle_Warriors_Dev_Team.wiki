@@ -11,6 +11,8 @@ I would like to make a simple request to shorten this repo name. I simply prefer
 
 List below are some links with more info about the project placed in wiki.git public wiki
 
+*Have had a serious issue trying to establish relative links for the wiki page so I will be removing these wiki pages. Also I found that regular github source markdown documents seem to follow the relative links very well. Also some of these pages will be moved to a private repository since software design issues placed here will not be interesting to none developers.* 
+
 [01.01 Design](wiki/01Design/01Design.md)
 
 [01.02 Learn AI](wiki/02LearnAI/02LearnAI.md)
